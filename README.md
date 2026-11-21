@@ -124,3 +124,7 @@ The backend accepts order statuses `Placed`, `Preparing`, `Ready`, and `Collecte
 ## Important
 
 This is a local development integration. It is not deployed online. Do not describe the demo UPI screen as a real payment gateway, or the local pickup-slot interface as database-backed booking.
+
+-----------------------------------------------
+
+* Developed as a part of SWYNEX Technologies Internship - Task 3 *
